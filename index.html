@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wordle</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="w.png" type="image/x-icon">   
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Wordle</h1>
+            <div class="stats">
+                <span>Played: <strong id="played">0</strong></span>
+                <span>Won: <strong id="won">0</strong></span>
+                <span>Streak: <strong id="streak">0</strong></span>
+            </div>
+        </header>
+        
+        <div id="game-board"></div>
+        
+        <div id="message" class="message"></div>
+        
+        <div id="keyboard"></div>
+        
+        <button id="new-game" class="new-game-btn">New Game</button>
+    </div>
+    
+    <script src="words.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
